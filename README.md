@@ -3,11 +3,9 @@
 An AI-powered Weather Analysis and Storm Prediction Agent built using Python, Streamlit, LangChain Deep Agents, and live weather APIs.
 
 StormWatch provides real-time weather updates, rainfall forecasts, and storm risk analysis for cities around the world. It also generates downloadable PDF weather reports for news feeds and further analysis.
-## 🖥️ Application Preview
+## 📸 Project Screenshot
 
-![StormWatch Dashboard](screenshots/stormwatch-dashboard.png)
-
-## 🚀 Features
+![StormWatch Dashboard](screenshots/stormwatch-dashboard.png)## 🚀 Features
 
 - 🌍 Live weather updates for cities worldwide.
 - 🌡️ Real-time temperature and humidity information.
