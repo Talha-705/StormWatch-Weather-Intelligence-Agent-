@@ -1,0 +1,8 @@
+deepagents>=0.7.41
+langchain>=1.5.2
+langchain-google-genai>=4.5.2
+langgraph>=1.2.24
+python-dotenv>=1.2.4
+reportlab>=5.1.2
+requests>=2.34.2
+streamlit
