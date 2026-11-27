@@ -1,0 +1,26 @@
+[project]
+name = "weather-storm-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Muhammad Talha", email = "mtalha2204238@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "deepagents>=0.7.41",
+    "langchain>=1.5.2",
+    "langchain-google-genai>=4.5.2",
+    "langgraph>=1.2.24",
+    "python-dotenv>=1.2.4",
+    "reportlab>=5.1.2",
+    "requests>=2.34.2",
+    "streamlit",
+]
+
+[project.scripts]
+weather-storm-agent = "weather_storm_agent:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
